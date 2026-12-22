@@ -165,8 +165,7 @@ PROJECTS_DATA = [
         'year': '2025',
         'type': 'Freeze',
         'description': 'A modern, fully responsive restaurant website designed to provide an immersive online dining experience.',
-        'features': [
-            'Fully responsive design for all devices',
+        'features': ['Fully responsive design for all devices',
             'Dynamic menu with category-based filtering',
             'Online table booking system',
             'Email/SMS contact form',
