@@ -265,7 +265,7 @@ EXPERIENCE_DATA = [
         'description': 'Completed a one-month cybersecurity internship working on four hands-on tasks covering packet sniffing, phishing awareness, secure coding review, and intrusion detection.',
         'responsibilities': [
             'Built a Python-based packet sniffer using Scapy to capture live network traffic, identify TCP/UDP/ICMP protocols, inspect ports, and read raw payload data.',
-            'Designed a phishing awareness training presentation ("Don't Take the Bait") covering red flags, social engineering tactics, fake URL analysis, and a stop-check-verify-report response process.',
+            'Designed a phishing awareness training presentation ("Don\'t Take the Bait") covering red flags, social engineering tactics, fake URL analysis, and a stop-check-verify-report response process.',
             'Performed a secure coding review of a Python web application and identified four critical vulnerabilities: hardcoded secrets, SQL injection, insecure deserialization, and OS command injection.',
             'Recommended secure fixes including parameterized queries, environment variables, JSON serialization, and removing shell=True.',
             'Configured and documented a Network Intrusion Detection System (NIDS) using Snort with custom rules to detect ICMP ping sweeps, SSH brute-force attempts, and XSS payloads.',
