@@ -257,8 +257,7 @@ EXPERIENCE_DATA = [
         ],
         'technologies': ['Kali Linux', 'VirtualBox','Footprinting', 'Nmap', 'Zenmap', 'WHOIS', 'DNSRecon', 'John the Ripper', 'Burp Suite', 'SQL Injection', 'VAPT']
     },
-
-    {
+      {
         'title': 'Horizon TechX (1 Month – Cybersecurity Intern)',
          'Role': 'Cybersecurity Intern',
         'company': 'Horizon TechX',
