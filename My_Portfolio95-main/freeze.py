@@ -1,24 +1,17 @@
 from flask_frozen import Freezer
+
 from app import app
 
-# Create freezer instance
-freezer = Freezer(app)
 
-# Skip specific URLs by overriding the freeze_yield method
-original_freeze_yield = freezer.freeze_yield
+# Export static files and the homepage. The homepage links to a POST-only
+# contact endpoint, so template links must not become export targets.
+freezer = Freezer(app, with_no_argument_rules=False, log_url_for=False)
 
-def custom_freeze_yield():
-    """Only include specific URLs to freeze"""
-    for url in original_freeze_yield():
-        # Skip POST-only routes
-        if url in ['/send_email', '/download_resume']:
-            continue
-        # Skip any dynamic URLs
-        if '?' in url or '&' in url:
-            continue
-        yield url
 
-freezer.freeze_yield = custom_freeze_yield
+@freezer.register_generator
+def portfolio_pages():
+    yield "/"
 
-if __name__ == '__main__':
+
+if __name__ == "__main__":
     freezer.freeze()
