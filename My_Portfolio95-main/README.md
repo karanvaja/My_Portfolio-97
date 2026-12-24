@@ -23,7 +23,7 @@ A modern, responsive cybersecurity portfolio website built with Flask, Python, H
 - **Icons**: Font Awesome
 - **Fonts**: Google Fonts (Orbitron, Rajdhani)
 
-  my resume live link : https://my-portfolio95-git-main-0999-51a2.vercel.app/
+  my resume live link : https://my-portfolio-97k.netlify.app/#home
 
 ## Installation
 
